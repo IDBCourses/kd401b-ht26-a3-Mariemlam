@@ -1,8 +1,8 @@
 :root {
-  --color-bg: hsl(107, 100%, 96%);
-  --color-text: hsl(168, 6%, 33%);
+  --color-bg: hsl(0, 0%, 96%);
+  --color-text: hsl(0, 0%, 20%);
   --color-accent: hsl(53, 82%, 21%);
-  --color-heading: hsl(171, 46%, 12%);
+  --color-heading: hsl(0, 0%, 1%);
 }
 
 body {
@@ -17,10 +17,14 @@ h4 {
   color: var(--color-heading);
 }
 
+header h1 {
+  color: hsl(0, 0%, 0%);
+}
+
 a {
   color: var(--color-accent);
 }
 
 a:hover {
-  color: hsl(53, 93%, 1%);
+  color: hsl(53, 93%, 12%);
 }
