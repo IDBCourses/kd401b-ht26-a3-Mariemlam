@@ -6,6 +6,7 @@
     <title>Portfolio: [Insert Name Here]</title>
     <script src="script.js" type="module"></script>
     <!-- Optional: Link to a CSS file if desired -->
+    <link id="type-stylesheet" rel="stylesheet" href="type.css" />
     <link id="theme-stylesheet" rel="stylesheet" href="light.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=New+Rocker&family=Playfair+Display:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link id="type-stylesheet" rel="stylesheet" href="type.css" />
+
     <link
       id="reading-stylesheet"
       rel="stylesheet"
@@ -35,6 +36,10 @@
     </header>
 
     <main>
+      <div class="mode-controls">
+        <button id="toggle-theme">Dark Mode</button>
+        <button id="toggle-reading">Reading Mode</button>
+      </div>
       <!-- Blog Post 1 -->
       <article>
         <h2>Title of the First Blog Post</h2>
@@ -95,8 +100,6 @@
     <footer>
       <p>&copy; 2025 Blog Site. All rights reserved.</p>
       <p><a href="mailto:contact@example.com">Contact Us</a></p>
-      <button id="toggle-theme">Dark Mode</button>
-      <button id="toggle-reading">Reading Mode</button>
     </footer>
   </body>
 </html>
