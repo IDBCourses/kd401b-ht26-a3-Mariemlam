@@ -1,6 +1,6 @@
 # Lighthouse report
 
-Generated 2026-11-26 04:03 UTC from commit `087ccaf`.
+Generated 2027-01-01 23:09 UTC from commit `b1f0a10`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 
 - **Browser errors were logged to the console**
 - **Image elements do not have explicit `width` and `height`**
-- **Eliminate render-blocking resources** (Est savings of 620 ms)
+- **Eliminate render-blocking resources** (Est savings of 510 ms)
 - **Document does not have a meta description**
-- **Improve image delivery** (Est savings of 18 KiB)
+- **Improve image delivery** (Est savings of 13 KiB)
 - **Network dependency tree**
 - **Render blocking requests**
