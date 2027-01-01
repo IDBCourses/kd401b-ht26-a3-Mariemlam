@@ -1,8 +1,8 @@
 :root {
-  --color-bg: hsl(108, 100%, 95%);
-  --color-text: hsl(176, 9%, 35%);
-  --color-accent: hsl(53, 93%, 20%);
-  --color-heading: hsl(175, 15%, 16%);
+  --color-bg: hsl(108, 85%, 95%);
+  --color-text: hsl(176, 16%, 24%);
+  --color-accent: hsl(52, 90%, 20%);
+  --color-heading: hsl(176, 22%, 6%);
 }
 
 body {
@@ -10,10 +10,12 @@ body {
   color: var(--color-text);
 }
 
-h1,
-h2,
-h3,
-h4 {
+h1 {
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+h1, h2, h3, h4 {
   color: var(--color-heading);
 }
 
@@ -22,5 +24,5 @@ a {
 }
 
 a:hover {
-  color: hsl(53, 93%, 20%);
+  color: hsl(52, 95%, 14%);
 }

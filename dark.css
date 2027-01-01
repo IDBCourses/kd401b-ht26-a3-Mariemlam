@@ -1,8 +1,8 @@
 :root {
-  --color-bg: hsl(107, 100%, 17%);
-  --color-text: hsl(175, 30%, 93%);
-  --color-accent: hsl(53, 80%, 83%);
-  --color-heading: hsl(180, 33%, 98%);
+  --color-bg: hsl(107, 85%, 14%);
+  --color-text: hsl(176, 25%, 96%);
+  --color-accent: hsl(53, 90%, 72%);
+  --color-heading: hsl(176, 35%, 96%);
   /* Dark mode fonts */
   --font-heading: "New Rocker", Georgia, serif;
   --font-body: "Playfair Display", Georgia, serif;
@@ -22,5 +22,5 @@ a {
   color: var(--color-accent);
 }
 a:hover {
-  color: hsl(53, 100%, 25%);
+  color: hsl(53, 95%, 84%);
 }
