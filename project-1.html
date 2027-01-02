@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 1 — Case Study</title>
+    <script src="script.js" type="module"></script>
+    <link id="type-stylesheet" rel="stylesheet" href="type.css" />
+    <link id="theme-stylesheet" rel="stylesheet" href="light.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=New+Rocker&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      id="reading-stylesheet"
+      rel="stylesheet"
+      href="reading.css"
+      disabled
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Project 1 — Case Study</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="mode-controls">
+        <button id="toggle-theme">Dark Mode</button>
+        <button id="toggle-reading">Reading Mode</button>
+      </div>
+
+      <article>
+        <h2>Accessibility Check Fixes</h2>
+        <p>
+          <time datetime="2026-01-01">January 2026</time> — Interaction Design
+        </p>
+
+        <section>
+          <h3>Overview</h3>
+          <ul>
+            <li>
+              Pa11y/axe reported color-contrast failure on the h1 element.
+            </li>
+            <li>
+              Computed contrast was ~13:1 (pass), but axe 4.13 flagged
+              needsFurtherReview.
+            </li>
+            <li>
+              Root cause: h1 used the Playfair Display web font (Google Fonts).
+            </li>
+          </ul>
+          <img
+            src="assets/project1.jpeg"
+            alt="Accessibility check screenshot"
+            width="600"
+          />
+        </section>
+
+        <section>
+          <h3>Problem</h3>
+          <ul>
+            <li>Rule: WCAG 2 AA color-contrast (axe 4.13).</li>
+            <li>Target: html &gt; body &gt; header &gt; h1.</li>
+            <li>
+              h1 color hsl(176, 22%, 6%) on light green bg hsl(108, 85%, 95%).
+            </li>
+            <li>
+              needsFurtherReview: true — axe could not resolve the background.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Process</h3>
+          <ul>
+            <li>Darkened heading from 12% to 6% lightness.</li>
+            <li>Added solid background-color to header and h1.</li>
+            <li>Switched HSL values to hex.</li>
+            <li>Changed font-weight to bold.</li>
+            <li>
+              Switched h1 font-family from Playfair Display to sans-serif —
+              Pa11y passed (0 errors).
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Outcome</h3>
+          <ul>
+            <li>Pa11y-ci now reports 0 errors.</li>
+            <li>
+              Fix: h1 { font-family: sans-serif; font-weight: bold; } in
+              light.css.
+            </li>
+            <li>Rest of the site keeps Playfair Display via type.css.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Tools</h3>
+          <ul>
+            <li>Pa11y / Pa11y-ci (axe 4.13 runner)</li>
+            <li>Stylelint</li>
+            <li>HTML / CSS / JS</li>
+            <li>Figma (mockup)</li>
+          </ul>
+        </section>
+      </article>
+
+      <aside>
+        <h3>Related</h3>
+        <ul>
+          <li><a href="index.html">Back to portfolio</a></li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Mariem Lamouni. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
